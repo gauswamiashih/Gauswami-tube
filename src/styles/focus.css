@@ -1,0 +1,13 @@
+.focus-dimmed {
+  opacity: 0.12;
+  filter: grayscale(40%);
+  pointer-events: none;
+  transition: opacity 280ms ease, filter 280ms ease;
+}
+
+.focus-active-stage {
+  position: relative;
+  z-index: 30;
+  box-shadow: 0 0 0 1px var(--kino-border-strong), 0 32px 80px rgba(0, 0, 0, 0.78);
+  transition: box-shadow 280ms ease;
+}
