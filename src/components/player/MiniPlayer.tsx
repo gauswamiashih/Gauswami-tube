@@ -1,5 +1,5 @@
 import { Maximize2, X } from 'lucide-react';
-import { usePlayback } from '../../context/PlaybackContext';
+import { usePlayback } from '../../context/playbackStore';
 import { formatDuration } from '../../utils/formatters';
 
 interface MiniPlayerProps {
