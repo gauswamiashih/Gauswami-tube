@@ -5,7 +5,7 @@ import type { CritiqueEntry, WatchNote } from '../types/workspace';
 import { CustomMediaPlayer } from '../components/player/CustomMediaPlayer';
 import { WatchNotesPanel } from '../components/notes/WatchNotesPanel';
 import { CritiqueThread } from '../components/comments/CritiqueThread';
-import { useFocusMode } from '../context/FocusModeContext';
+import { useFocusMode } from '../context/focusModeStore';
 import { formatDuration, formatRelativeDate, formatViewCount } from '../utils/formatters';
 
 interface WatchStagePageProps {

@@ -1,5 +1,5 @@
 import { Keyboard, ShieldCheck, Smartphone } from 'lucide-react';
-import { useFocusMode } from '../context/FocusModeContext';
+import { useFocusMode } from '../context/focusModeStore';
 
 export default function SettingsPage({ onOpenShortcuts }: { onOpenShortcuts: () => void }) {
   const { focusMode, toggleFocusMode } = useFocusMode();

@@ -1,12 +1,5 @@
-import { createContext, useContext, useState, type ReactNode } from 'react';
-
-interface FocusModeContextValue {
-  focusMode: boolean;
-  toggleFocusMode: () => void;
-  setFocusMode: (enabled: boolean) => void;
-}
-
-const FocusModeContext = createContext<FocusModeContextValue | null>(null);
+import { useState, type ReactNode } from 'react';
+import { FocusModeContext } from './focusModeStore';
 
 export function FocusModeProvider({ children }: { children: ReactNode }) {
   const [focusMode, setFocusMode] = useState(false);
@@ -22,12 +15,4 @@ export function FocusModeProvider({ children }: { children: ReactNode }) {
       {children}
     </FocusModeContext.Provider>
   );
-}
-
-export function useFocusMode() {
-  const ctx = useContext(FocusModeContext);
-  if (!ctx) {
-    throw new Error('useFocusMode must be used inside FocusModeProvider');
-  }
-  return ctx;
 }
