@@ -1,0 +1,16 @@
+:root {
+  --kino-bg: #0a0a0c;
+  --kino-surface: #131317;
+  --kino-elevated: #1a1a20;
+  --kino-border: #222228;
+  --kino-border-strong: #32323b;
+  --kino-text-primary: #f4f4f6;
+  --kino-text-secondary: #8a8a94;
+  --kino-text-muted: #5b5b66;
+  --kino-accent: #ffffff;
+  --kino-amber: #e5a93c;
+  --kino-amber-soft: rgba(229, 169, 60, 0.14);
+  --kino-danger: #ef4444;
+  --kino-font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --kino-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
